@@ -1,15 +1,11 @@
-package org.example;
-
 public class Main {
     public static void main(String[] args) {
-        String name;
 
-        if (args.length > 0) {
-            name = args[0];
+        if (args.length == 0) {
+            System.out.println("Hello World");
         } else {
-            name = "World";
+            String result = String.join(", ", args);
+            System.out.println("Hello " + result);
         }
-
-        System.out.println("Hello, " + name);
     }
 }
