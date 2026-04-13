@@ -2,23 +2,16 @@ public class Main {
 
     public static void main(String[] args) {
 
-        // If no arguments → default message
+        // Default case
         if (args.length == 0) {
             System.out.println("Hello, World!");
             return;
         }
 
-        String names = "";
+        // Join names with comma and space
+        String names = String.join(", ", args);
 
-        // Enhanced for loop to concatenate names
-        for (String name : args) {
-            names += name + ", ";
-        }
-
-        // Remove trailing ", " using substring
-        names = names.substring(0, names.length() - 2);
-
-        // Print final greeting
+        // Print greeting
         System.out.println("Hello, " + names + "!");
     }
 }
